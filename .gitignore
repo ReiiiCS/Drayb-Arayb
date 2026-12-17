@@ -1,0 +1,7 @@
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Keep full demo video local (too large for normal git push; upload as Release asset)
+Arayb.mp4
